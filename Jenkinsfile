@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   environment {
-    IMAGE = "ranjandevopsec/static-site"
+    IMAGE = "ranjandevopsec/static-web-3"
     TAG = "latest"
   }
 
